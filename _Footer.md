@@ -13,3 +13,16 @@
 - it should return 3 when provided arary is [1,2'3]
 - it should return 'hello' when provided array is ['hello']
 
+### describe min
+- it should return 1 when provided array is [2,1]
+- it should return -2 when provided array is [-2,-1]
+- it should return o when provided array is [1,0]
+- it should return 1 if the first digit of array is [1,1]
+- it should return 2 if the first digit of array is [2,2]
+
+### describe max
+- it should return 4 when provided array is [2,4]
+- it should return -1 when peovided array is [-1,-4]
+- it should return o when provided array is [0,-1]
+- it should return 2 when the first digit of array is [2,2]
+
