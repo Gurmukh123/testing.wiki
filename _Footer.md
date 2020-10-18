@@ -47,4 +47,21 @@
 - if the array contain only one element [1] it will return 1
 
 ### describe average 
-- if the array 
+- if the array is empty it will return null as average.
+- if the array consists of two numbers or more it will find the average of numbers with the average formulae and return the value.
+- if the array consists of only one number it will return the same number.
+
+### describe smallest
+- if the array is [2,5,1] it will return [2] as output the (smallest)
+- if the array is empty then it will return null.
+- if the array is [-1,-2,0,5,10] it will return -2 as output
+
+### describe largest
+- if the array is [2,5,1] it will return 5
+- if the array is [0,10,-1,-5] it will return 10
+- if the array is empty [] it will return a null value
+
+### describe merge
+- if there are two arrays like [1,2] and [3,4] then it will return [1,3,2,4]
+- if one of the array is empty then it will show the vacant array that has values.
+- if both of the arrays are empty then it will return a null value 
